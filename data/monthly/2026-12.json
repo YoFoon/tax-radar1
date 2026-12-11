@@ -1,23 +1,25 @@
 {
-  "updated_at": "2026-12-10T20:01:42.292684+08:00",
-  "count": 55,
+  "updated_at": "2026-12-11T11:01:22.997418+08:00",
+  "count": 57,
   "topics": [
     {
-      "id": "5a371c2529b8",
-      "title": "做税收科普被骂 “脑瘫”？月薪 5 千交税真相，为何有人急到拉黑？",
-      "summary": "做税收科普被骂 “脑瘫”？月薪 5 千交税真相，为何有人急到拉黑？",
+      "id": "898a3ad8cbac",
+      "title": "全网最完整！税务师必看【税法一】最新完整版精讲课程，配套讲义丨题库丨PPT丨三色笔记",
+      "summary": "完整版的课程上传完成了！麻烦大家还是帮忙点一个三连增加一下权重！下架不用担心哈，我在看到提醒的第一时间都会给大家重新上传的！大家一定要关注我！相关的备考资料和笔记都可以找我分享！",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "帝王夜谈",
-      "url": "http://www.bilibili.com/video/av116041376145056",
-      "time": "2026-12-10 20:01",
-      "heat": 287972,
-      "discussions": "2.5万",
+      "author": "在学职考君",
+      "url": "http://www.bilibili.com/video/av113700048475870",
+      "time": "2026-12-11 11:01",
+      "heat": 144914,
+      "discussions": "8710",
       "tags": [
-        "税收"
+        "税务",
+        "税法",
+        "税务师"
       ],
       "isHot": true,
-      "detail": "<p>做税收科普被骂 “脑瘫”？月薪 5 千交税真相，为何有人急到拉黑？</p>"
+      "detail": "<p>完整版的课程上传完成了！麻烦大家还是帮忙点一个三连增加一下权重！下架不用担心哈，我在看到提醒的第一时间都会给大家重新上传的！大家一定要关注我！相关的备考资料和笔记都可以找我分享！</p>"
     },
     {
       "id": "fc0b0bc2831d",
@@ -27,8 +29,8 @@
       "platform_class": "platform-bilibili",
       "author": "东奥教育",
       "url": "http://www.bilibili.com/video/av116814755467428",
-      "time": "2026-12-10 20:01",
-      "heat": 118479,
+      "time": "2026-12-11 11:01",
+      "heat": 118771,
       "discussions": "1.1万",
       "tags": [
         "税务",
@@ -39,6 +41,23 @@
       "detail": "<p>课程内容：2026年税务师《税法一》基础精讲班-彭婷\n\n【一备两考】东奥中级&amp;注会免费备考课程👇👇👇\n26年《中级会计实务》课程：BV1j7ojYREm7\n26年中级《经济法》课程：BV1i9EizoEaj\n26年中级《财务管理》课程：BV1WREWzBEZM\n26年注会课程《会计》：BV1pK41157Zj\n26年注会课程《审计》：BV1WFRVYXE4x\n26年注会课程《税法》：BV1</p>"
     },
     {
+      "id": "66bd066b5f83",
+      "title": "2026年税务结构化小组面试基础课【老夏团队】",
+      "summary": "2026年税务结构化小组面试基础课【老夏团队】",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "公考老夏",
+      "url": "http://www.bilibili.com/video/av113637284905224",
+      "time": "2026-12-11 11:01",
+      "heat": 78201,
+      "discussions": "5875",
+      "tags": [
+        "税务"
+      ],
+      "isHot": true,
+      "detail": "<p>2026年税务结构化小组面试基础课【老夏团队】</p>"
+    },
+    {
       "id": "2ef49b269528",
       "title": "中国为何至今还不收遗产税？",
       "summary": "中国为何至今还不收遗产税？",
@@ -46,11 +65,11 @@
       "platform_class": "platform-bilibili",
       "author": "山河有声",
       "url": "http://www.bilibili.com/video/av117703813760016",
-      "time": "2026-12-10 20:01",
-      "heat": 46902,
-      "discussions": "1905",
+      "time": "2026-12-11 11:01",
+      "heat": 47195,
+      "discussions": "1913",
       "tags": [],
-      "isHot": true,
+      "isHot": false,
       "detail": "<p>中国为何至今还不收遗产税？</p>"
     },
     {
@@ -61,8 +80,8 @@
       "platform_class": "platform-bilibili",
       "author": "爱学习的偏口鱼",
       "url": "http://www.bilibili.com/video/av115426692436528",
-      "time": "2026-12-10 20:01",
-      "heat": 24980,
+      "time": "2026-12-11 11:01",
+      "heat": 24997,
       "discussions": "210",
       "tags": [
         "税务",
@@ -72,6 +91,23 @@
       "detail": "<p>-</p>"
     },
     {
+      "id": "e277f46cfb1d",
+      "title": "21天税收筹划（全）",
+      "summary": "21天税收筹划",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "努力的冰美式",
+      "url": "http://www.bilibili.com/video/av243055235",
+      "time": "2026-12-11 11:01",
+      "heat": 19760,
+      "discussions": "540",
+      "tags": [
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>21天税收筹划</p>"
+    },
+    {
       "id": "b328a7a67cda",
       "title": "《国际税收》 朱青（税务433）",
       "summary": "2022年税务硕士考研群：830952137；\n2022年税务硕士考研群：830952137；\n2022年税务硕士考研群：830952137；\n2022年税务硕士考研群：830952137；\n2022年税务硕士考研群：830952137；",
@@ -79,8 +115,8 @@
       "platform_class": "platform-bilibili",
       "author": "小熊老师带你飞",
       "url": "http://www.bilibili.com/video/av717134900",
-      "time": "2026-12-10 20:01",
-      "heat": 13441,
+      "time": "2026-12-11 11:01",
+      "heat": 13446,
       "discussions": "574",
       "tags": [
         "税收",
@@ -97,8 +133,8 @@
       "platform_class": "platform-bilibili",
       "author": "经管老邢",
       "url": "http://www.bilibili.com/video/av728404368",
-      "time": "2026-12-10 20:01",
-      "heat": 11514,
+      "time": "2026-12-11 11:01",
+      "heat": 11517,
       "discussions": "246",
       "tags": [
         "税收"
@@ -114,8 +150,8 @@
       "platform_class": "platform-bilibili",
       "author": "你好庚子君",
       "url": "http://www.bilibili.com/video/av378204704",
-      "time": "2026-12-10 20:01",
-      "heat": 6202,
+      "time": "2026-12-11 11:01",
+      "heat": 6205,
       "discussions": "70",
       "tags": [
         "税收",
@@ -132,8 +168,8 @@
       "platform_class": "platform-bilibili",
       "author": "晗妈会计",
       "url": "http://www.bilibili.com/video/av114640730195595",
-      "time": "2026-12-10 20:01",
-      "heat": 4384,
+      "time": "2026-12-11 11:01",
+      "heat": 4385,
       "discussions": "151",
       "tags": [
         "税务",
@@ -150,8 +186,8 @@
       "platform_class": "platform-bilibili",
       "author": "TED官方精选",
       "url": "http://www.bilibili.com/video/av115101466105543",
-      "time": "2026-12-10 20:01",
-      "heat": 3071,
+      "time": "2026-12-11 11:01",
+      "heat": 3072,
       "discussions": "33",
       "tags": [
         "税收",
@@ -161,40 +197,107 @@
       "detail": "<p>你知道吗？我们辛苦赚来的钱，总有一部分会以“税”的形式交给“猴政府”。但这笔钱到底拿去干嘛了？买房看病退休金，原来都靠它！视频用最有趣的“猴子打工”比喻，带你秒懂各种税是啥、怎么算。还会揭秘富人常用的合法避税方法，以及万一不交税会有多可怕的后果！看完这集，让你对税不再一头雾水！</p>"
     },
     {
-      "id": "2cb778049e36",
-      "title": "股权架构与税务规划【轻松搞定“法律+股权+税务规划”】",
-      "summary": "股权架构与税务规划【轻松搞定“法律+股权+税务规划”】",
+      "id": "79053a8053e5",
+      "title": "【维多利亚3】新手教学：税收与建设",
+      "summary": "游戏：维多利亚3\n又名《资本家是怎样炼成的》",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "公文写作金笔文秘",
-      "url": "http://www.bilibili.com/video/av116503789766576",
-      "time": "2026-12-10 20:01",
-      "heat": 3033,
-      "discussions": "9",
+      "author": "x六分之一x",
+      "url": "http://www.bilibili.com/video/av389891080",
+      "time": "2026-12-11 11:01",
+      "heat": 3002,
+      "discussions": "61",
+      "tags": [
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>游戏：维多利亚3\n又名《资本家是怎样炼成的》</p>"
+    },
+    {
+      "id": "768a22b28b96",
+      "title": "6.8.2税收对福利的影响|弹性与税收归宿",
+      "summary": "这一节主要分析了税收对于社会福利的影响，也分析了需求曲线的弹性和供给曲线的弹性对于税收负担量的影响",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "铁打的人在打铁",
+      "url": "http://www.bilibili.com/video/av339874662",
+      "time": "2026-12-11 11:01",
+      "heat": 2555,
+      "discussions": "28",
+      "tags": [
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>这一节主要分析了税收对于社会福利的影响，也分析了需求曲线的弹性和供给曲线的弹性对于税收负担量的影响</p>"
+    },
+    {
+      "id": "d6367fe757c2",
+      "title": "2026 高级会计师 基础夯实 + 冲刺提分课",
+      "summary": "2026 高会课程 精研考点稳上岸全程班\n2026 高级会计师 在职备考高效提分课\n2026 高会 考点精解 + 评审护航通关课\n2026 高级会计师课程 冲刺 60 + 核心精讲\n2026 高会备考 准则精析 + 实战答题课\n2026 高级会计师 评审全流程精品指导课\n2026 高会课程 零基础进阶冲证全程课\n2026 高级会计师 真题精刷 + 考点串讲课\n2026 高会 答辩实战模拟 + 技巧",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "bili_73716121530",
+      "url": "http://www.bilibili.com/video/av115951466979312",
+      "time": "2026-12-11 11:01",
+      "heat": 2446,
+      "discussions": "6",
+      "tags": [
+        "会计"
+      ],
+      "isHot": false,
+      "detail": "<p>2026 高会课程 精研考点稳上岸全程班\n2026 高级会计师 在职备考高效提分课\n2026 高会 考点精解 + 评审护航通关课\n2026 高级会计师课程 冲刺 60 + 核心精讲\n2026 高会备考 准则精析 + 实战答题课\n2026 高级会计师 评审全流程精品指导课\n2026 高会课程 零基础进阶冲证全程课\n2026 高级会计师 真题精刷 + 考点串讲课\n2026 高会 答辩实战模拟 + 技巧</p>"
+    },
+    {
+      "id": "2f4020315a33",
+      "title": "26国考税务面试热点：全国税务工作会议",
+      "summary": "全国税务工作会议在北京召开（税务面试必看素材，内容涵盖了 2025年税务部门取得成绩及 2026年税务部门的工作目标，内容可借鉴性高，数据较新可记忆性强。）",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "公考路上有晨曦",
+      "url": "http://www.bilibili.com/video/av115983779890441",
+      "time": "2026-12-11 11:01",
+      "heat": 2278,
+      "discussions": "33",
       "tags": [
         "税务"
       ],
       "isHot": false,
-      "detail": "<p>股权架构与税务规划【轻松搞定“法律+股权+税务规划”】</p>"
+      "detail": "<p>全国税务工作会议在北京召开（税务面试必看素材，内容涵盖了 2025年税务部门取得成绩及 2026年税务部门的工作目标，内容可借鉴性高，数据较新可记忆性强。）</p>"
     },
     {
-      "id": "1937a06033af",
-      "title": "房产税、土地使用税在电子税务局怎么采集？",
-      "summary": "-",
+      "id": "70fa724261c6",
+      "title": "增值税优惠政策衔接事项深度解析（财税2026年 第10号公告解读）",
+      "summary": "本视频内容深度解析财税2026年第10号公告相关内容\n主要包括\n1.政策背景与核心变化\n2.行业解读与实操案例\n3.风险防控与总结展望\n干货满满，诚意满满。\n财税问题千千万，关注侯哥找答案。\n如果觉得不错，记得一键三连噢。您的支持是我创作的动力！",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "晗妈会计",
-      "url": "http://www.bilibili.com/video/av113208526440945",
-      "time": "2026-12-10 20:01",
-      "heat": 1502,
-      "discussions": "23",
+      "author": "侯哥讲财税",
+      "url": "http://www.bilibili.com/video/av116136083457574",
+      "time": "2026-12-11 11:01",
+      "heat": 1547,
+      "discussions": "30",
       "tags": [
-        "房产税",
-        "税务",
-        "税务局"
+        "增值税"
       ],
       "isHot": false,
-      "detail": "<p>-</p>"
+      "detail": "<p>本视频内容深度解析财税2026年第10号公告相关内容\n主要包括\n1.政策背景与核心变化\n2.行业解读与实操案例\n3.风险防控与总结展望\n干货满满，诚意满满。\n财税问题千千万，关注侯哥找答案。\n如果觉得不错，记得一键三连噢。您的支持是我创作的动力！</p>"
+    },
+    {
+      "id": "249e0f78018a",
+      "title": "433税务考研必学！！🤔如何理解《税收学》中的“税收超额负担”？",
+      "summary": "最新纸质背诵资料、每年直播讲解最新课程，请查看评论区置顶联系我们~",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "税务考研小魁学姐",
+      "url": "http://www.bilibili.com/video/av954049129",
+      "time": "2026-12-11 11:01",
+      "heat": 1400,
+      "discussions": "33",
+      "tags": [
+        "税收",
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>最新纸质背诵资料、每年直播讲解最新课程，请查看评论区置顶联系我们~</p>"
     },
     {
       "id": "8dd3a13f64b8",
@@ -204,9 +307,9 @@
       "platform_class": "platform-bilibili",
       "author": "sunriches-",
       "url": "http://www.bilibili.com/video/av117716446872455",
-      "time": "2026-12-10 20:01",
-      "heat": 1193,
-      "discussions": "13",
+      "time": "2026-12-11 11:01",
+      "heat": 1221,
+      "discussions": "16",
       "tags": [],
       "isHot": false,
       "detail": "<p>为何还要拼命收税？</p>"
@@ -219,8 +322,8 @@
       "platform_class": "platform-bilibili",
       "author": "陪你学碎法",
       "url": "http://www.bilibili.com/video/av117080020030552",
-      "time": "2026-12-10 20:01",
-      "heat": 846,
+      "time": "2026-12-11 11:01",
+      "heat": 849,
       "discussions": "16",
       "tags": [
         "税收",
@@ -230,22 +333,94 @@
       "detail": "<p>税务专硕开放型论述题如何作答？个人经验分享</p>"
     },
     {
-      "id": "a860a2c077ad",
-      "title": "2027年度个税专项附加扣除信息填报开始啦!12月1日开始通过个税APP填报2027年度扣除信息，记住要在12月31日前填报完成，填对了能多退一大笔!",
-      "summary": "-",
+      "id": "a63ec96dee5f",
+      "title": "国家税收",
+      "summary": "来自网络\n学习交流之用",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "刷到的知识",
-      "url": "http://www.bilibili.com/video/av117716916765745",
-      "time": "2026-12-10 20:01",
-      "heat": 601,
-      "discussions": "5",
+      "author": "你真是个天才呀",
+      "url": "http://www.bilibili.com/video/av424786831",
+      "time": "2026-12-11 11:01",
+      "heat": 692,
+      "discussions": "18",
       "tags": [
-        "个税",
-        "专项附加扣除"
+        "税收"
       ],
       "isHot": false,
-      "detail": "<p>-</p>"
+      "detail": "<p>来自网络\n学习交流之用</p>"
+    },
+    {
+      "id": "7636d0d0c423",
+      "title": "2025【税务专硕】税收学精讲班（吕冰洋版本）超全讲解！一听就懂",
+      "summary": "各院校指定税收学版本精讲精练、带背课程，请查看评论区置顶联系我们~",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "税务考研小魁学姐",
+      "url": "http://www.bilibili.com/video/av1954990368",
+      "time": "2026-12-11 11:01",
+      "heat": 683,
+      "discussions": "16",
+      "tags": [
+        "税收",
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>各院校指定税收学版本精讲精练、带背课程，请查看评论区置顶联系我们~</p>"
+    },
+    {
+      "id": "0a101bd28722",
+      "title": "盘点近期税收新规",
+      "summary": "盘点近期税收新规①地方附加税；②非应税交易；③上市公司限售股；④外籍个人股息红利；⑤代扣代缴自然人增值税；⑥完善商品住房现房销售；⑦对电池产品分步征收消费税；⑧征管法修订草案地方地方附加税地方附加税附加税",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "懂点税",
+      "url": "http://www.bilibili.com/video/av117240359820561",
+      "time": "2026-12-11 11:01",
+      "heat": 637,
+      "discussions": "18",
+      "tags": [
+        "增值税",
+        "消费税",
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>盘点近期税收新规①地方附加税；②非应税交易；③上市公司限售股；④外籍个人股息红利；⑤代扣代缴自然人增值税；⑥完善商品住房现房销售；⑦对电池产品分步征收消费税；⑧征管法修订草案地方地方附加税地方附加税附加税</p>"
+    },
+    {
+      "id": "0a61a42d7db9",
+      "title": "利润表新旧结构对比，财会人又要学新内容了",
+      "summary": "利润表新旧结构对比，财会人又要学新内容了",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "高红瑞讲会计",
+      "url": "http://www.bilibili.com/video/av117309247064584",
+      "time": "2026-12-11 11:01",
+      "heat": 475,
+      "discussions": "7",
+      "tags": [
+        "利润表"
+      ],
+      "isHot": false,
+      "detail": "<p>利润表新旧结构对比，财会人又要学新内容了</p>"
+    },
+    {
+      "id": "3535c33c4c9d",
+      "title": "中国税收历史",
+      "summary": "《中国税收历史》短片共涉及了十四个历史时期，详细科普了中国税收制度从古代到现代的演变历程，涉及多个历史时期，中国税收制度历经千年，演变历程波澜壮阔，从夏商周时期井田制作为税收雏形，战国鲁国初税亩打破旧制，秦朝统一赋税、汉朝多样税制，制度不断调整，唐朝租庸调制与两税法，宋朝王安石变法中的方田均税法和募役法探索公平与发展，明朝一条鞭法开启实物税像货币税转变，直到清朝摊丁入亩完善古代税收制度，再到新中国",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "柳木李花",
+      "url": "http://www.bilibili.com/video/av114583301787813",
+      "time": "2026-12-11 11:01",
+      "heat": 451,
+      "discussions": "0",
+      "tags": [
+        "税收",
+        "税制",
+        "税法"
+      ],
+      "isHot": false,
+      "detail": "<p>《中国税收历史》短片共涉及了十四个历史时期，详细科普了中国税收制度从古代到现代的演变历程，涉及多个历史时期，中国税收制度历经千年，演变历程波澜壮阔，从夏商周时期井田制作为税收雏形，战国鲁国初税亩打破旧制，秦朝统一赋税、汉朝多样税制，制度不断调整，唐朝租庸调制与两税法，宋朝王安石变法中的方田均税法和募役法探索公平与发展，明朝一条鞭法开启实物税像货币税转变，直到清朝摊丁入亩完善古代税收制度，再到新中国</p>"
     },
     {
       "id": "2d39bcbbdb65",
@@ -255,7 +430,7 @@
       "platform_class": "platform-bilibili",
       "author": "君岸pro",
       "url": "http://www.bilibili.com/video/av115922090068143",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 323,
       "discussions": "15",
       "tags": [
@@ -265,6 +440,40 @@
       "detail": "<p>第五讲：税务知识专项课(简洁实用）</p>"
     },
     {
+      "id": "29fcda9220c9",
+      "title": "【2026新教材解读】孙孝群：财税：2026新教材解析直播",
+      "summary": "大家好，2026 中经财税，新教材变动，来啦！\n此为合集，可按顺序观看~课程持续更新中\n点赞、投币、评论、关注，后台私信领专属学习包、讲义等。\n完整全套精讲课程，请看此视频评论区置顶蓝字。祝大家逢考必过！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "环球青藤",
+      "url": "http://www.bilibili.com/video/av116882183034298",
+      "time": "2026-12-11 11:01",
+      "heat": 300,
+      "discussions": "24",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>大家好，2026 中经财税，新教材变动，来啦！\n此为合集，可按顺序观看~课程持续更新中\n点赞、投币、评论、关注，后台私信领专属学习包、讲义等。\n完整全套精讲课程，请看此视频评论区置顶蓝字。祝大家逢考必过！</p>"
+    },
+    {
+      "id": "bc656f7a3fa5",
+      "title": "东北财经大学税务专硕433中国税收第十版课程",
+      "summary": "黄老师，副教授，高级经济师，资产评估师，税务师，中级会计师，高校从教9年，主讲税务。主要承担本科税务试卷出题、批阅、题库建设。授课经验丰富，讲授东财初复试税务专硕6年。声音洪亮，重难点分明，授课学生无数，初试学生专业课成为学生优势学科。\n2021级复试学生全部逆袭上岸。其中，王X承，张X琪，汪X伶上岸考生逆袭名次19名、16名、12名不等。22级初试成绩平均分120左右，复试考生张*星成绩逆袭22",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "东财考研加油站",
+      "url": "http://www.bilibili.com/video/av869103908",
+      "time": "2026-12-11 11:01",
+      "heat": 265,
+      "discussions": "9",
+      "tags": [
+        "税收",
+        "税务",
+        "会计"
+      ],
+      "isHot": false,
+      "detail": "<p>黄老师，副教授，高级经济师，资产评估师，税务师，中级会计师，高校从教9年，主讲税务。主要承担本科税务试卷出题、批阅、题库建设。授课经验丰富，讲授东财初复试税务专硕6年。声音洪亮，重难点分明，授课学生无数，初试学生专业课成为学生优势学科。\n2021级复试学生全部逆袭上岸。其中，王X承，张X琪，汪X伶上岸考生逆袭名次19名、16名、12名不等。22级初试成绩平均分120左右，复试考生张*星成绩逆袭22</p>"
+    },
+    {
       "id": "4dc6ae6d1da7",
       "title": "11月起，这些财税新规开始施行",
       "summary": "11月起，这些财税新规开始施行",
@@ -272,7 +481,7 @@
       "platform_class": "platform-bilibili",
       "author": "计学计会",
       "url": "http://www.bilibili.com/video/av117539816347598",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 249,
       "discussions": "0",
       "tags": [],
@@ -287,8 +496,8 @@
       "platform_class": "platform-bilibili",
       "author": "计学计会",
       "url": "http://www.bilibili.com/video/av117721798811293",
-      "time": "2026-12-10 20:01",
-      "heat": 227,
+      "time": "2026-12-11 11:01",
+      "heat": 236,
       "discussions": "3",
       "tags": [
         "增值税",
@@ -298,24 +507,6 @@
       "detail": "<p>新版增值税申报表全面启用，最全填报指南来了！</p>"
     },
     {
-      "id": "f875436b3d9d",
-      "title": "【最强中文配音】哈佛大学-公共经济学，税收与社会保障，经济学考研必备｜Raj Chetty亲讲｜Public Economics 2012",
-      "summary": "哈佛大学研究生课《公共经济学》（Economics 2450A: Public Economics），主讲 Raj Chetty（2013 年克拉克奖得主，「机会洞察」Opportunity Insights 创办人）｜专题 1–7 共 24 讲，约 28 小时｜油管原片首讲 23 万播放｜中文配音版\n\n📌 本期看点\n· 专题 1 导论：政府为什么要干预市场，现代公共经济学怎样把理论和数据接起来\n",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "名校课程-顶级中配",
-      "url": "http://www.bilibili.com/video/av117630849520959",
-      "time": "2026-12-10 20:01",
-      "heat": 187,
-      "discussions": "1",
-      "tags": [
-        "税收",
-        "税负"
-      ],
-      "isHot": false,
-      "detail": "<p>哈佛大学研究生课《公共经济学》（Economics 2450A: Public Economics），主讲 Raj Chetty（2013 年克拉克奖得主，「机会洞察」Opportunity Insights 创办人）｜专题 1–7 共 24 讲，约 28 小时｜油管原片首讲 23 万播放｜中文配音版\n\n📌 本期看点\n· 专题 1 导论：政府为什么要干预市场，现代公共经济学怎样把理论和数据接起来\n</p>"
-    },
-    {
       "id": "b271cea45153",
       "title": "税收的秘密 第5期：香港一日游骗税",
       "summary": "一批货从深圳运到香港，当天掉头运回来，一单就能骗走几千万，一个团伙三年骗了7个亿。",
@@ -323,8 +514,8 @@
       "platform_class": "platform-bilibili",
       "author": "兔子财富趋势",
       "url": "http://www.bilibili.com/video/av117736495645785",
-      "time": "2026-12-10 20:01",
-      "heat": 152,
+      "time": "2026-12-11 11:01",
+      "heat": 154,
       "discussions": "3",
       "tags": [
         "税收"
@@ -333,38 +524,23 @@
       "detail": "<p>一批货从深圳运到香港，当天掉头运回来，一单就能骗走几千万，一个团伙三年骗了7个亿。</p>"
     },
     {
-      "id": "d6e09732f206",
-      "title": "财务报表风险分析与税收规划",
-      "summary": "财务报表风险分析与税收规划",
+      "id": "47665ee30cb8",
+      "title": "2027 葛瑞税务师税法一全体系课 葛瑞税法一增值税 葛瑞税法一2026 葛瑞税法一土地增值税 葛瑞税法 税务师葛瑞税法 葛瑞老师税法一全课程 税法一葛瑞 税务",
+      "summary": "2027 葛瑞税法原理基础入门课程\n2027 葛瑞增值税全流程计税精讲班\n2027 葛瑞消费税计税依据判定课\n2027 葛瑞土地增值税完整计算课程\n2027 葛瑞资源税税目计税规则讲解\n2027 葛瑞附加税费计税基础梳理课\n2027 葛瑞小税种征管考点汇总课程\n2027 葛瑞关税完税价格确定专题课\n2027 葛瑞非税收入征收规则精讲\n2027 葛瑞预习阶段先行铺垫课程\n2027 葛瑞基础阶段扫清概",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "黑马网络资料整理站",
-      "url": "http://www.bilibili.com/video/av117703830411982",
-      "time": "2026-12-10 20:01",
-      "heat": 143,
-      "discussions": "1",
+      "author": "知识小舍",
+      "url": "http://www.bilibili.com/video/av117726177792322",
+      "time": "2026-12-11 11:01",
+      "heat": 153,
+      "discussions": "2",
       "tags": [
-        "税收",
-        "财务",
-        "报表"
+        "增值税",
+        "消费税",
+        "土地增值税"
       ],
       "isHot": false,
-      "detail": "<p>财务报表风险分析与税收规划</p>"
-    },
-    {
-      "id": "d70cdaacb6d5",
-      "title": "财税梁梁不吃香菜",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "bili_54463867633",
-      "url": "http://www.bilibili.com/video/av117602747686347",
-      "time": "2026-12-10 20:01",
-      "heat": 135,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>-</p>"
+      "detail": "<p>2027 葛瑞税法原理基础入门课程\n2027 葛瑞增值税全流程计税精讲班\n2027 葛瑞消费税计税依据判定课\n2027 葛瑞土地增值税完整计算课程\n2027 葛瑞资源税税目计税规则讲解\n2027 葛瑞附加税费计税基础梳理课\n2027 葛瑞小税种征管考点汇总课程\n2027 葛瑞关税完税价格确定专题课\n2027 葛瑞非税收入征收规则精讲\n2027 葛瑞预习阶段先行铺垫课程\n2027 葛瑞基础阶段扫清概</p>"
     },
     {
       "id": "3d8b8bae8af2",
@@ -374,14 +550,48 @@
       "platform_class": "platform-bilibili",
       "author": "公选王-遴选翰林院",
       "url": "http://www.bilibili.com/video/av117704065352771",
-      "time": "2026-12-10 20:01",
-      "heat": 128,
+      "time": "2026-12-11 11:01",
+      "heat": 130,
       "discussions": "1",
       "tags": [
         "税务"
       ],
       "isHot": false,
       "detail": "<p>点击链接，免费领取26山西税务遴选笔试备考资料包：https://www.bilibili.com/opus/1097932273844486150?spm_id_from=333.1387.0.0</p>"
+    },
+    {
+      "id": "7f7e4e8860f8",
+      "title": "魏禾金税四期税务稽查风险应对视频课程",
+      "summary": "魏禾金税四期税务稽查风险应对视频课程",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "账号已注销",
+      "url": "http://www.bilibili.com/video/av116340161514479",
+      "time": "2026-12-11 11:01",
+      "heat": 123,
+      "discussions": "0",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>魏禾金税四期税务稽查风险应对视频课程</p>"
+    },
+    {
+      "id": "a6fdf644bfbb",
+      "title": "2026年湖北省税务系统内部招考笔试 - 备考公开(政策理论精讲)课-公选王遴选|税务遴选|湖北税务|湖北遴选|税务招考|遴选备考|遴选笔试",
+      "summary": "点击链接，免费领取湖北税务笔试备考资料：https://www.bilibili.com/opus/1097932273844486150?spm_id_from=333.1387.0.0",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "公选王-遴选翰林院",
+      "url": "http://www.bilibili.com/video/av117754346866297",
+      "time": "2026-12-11 11:01",
+      "heat": 121,
+      "discussions": "1",
+      "tags": [
+        "税务"
+      ],
+      "isHot": false,
+      "detail": "<p>点击链接，免费领取湖北税务笔试备考资料：https://www.bilibili.com/opus/1097932273844486150?spm_id_from=333.1387.0.0</p>"
     },
     {
       "id": "7ba87b33b9f6",
@@ -391,8 +601,8 @@
       "platform_class": "platform-bilibili",
       "author": "毛头鹰水铺程掌柜",
       "url": "http://www.bilibili.com/video/av116584991427471",
-      "time": "2026-12-10 20:01",
-      "heat": 109,
+      "time": "2026-12-11 11:01",
+      "heat": 110,
       "discussions": "0",
       "tags": [
         "个税",
@@ -402,21 +612,6 @@
       "detail": "<p>·考什么证书可以扣除？同时考多个证书可以叠加扣除么？继续教育可以让父母扣么？学习能扣么？</p>"
     },
     {
-      "id": "20f1501219b9",
-      "title": "2027高级经济师高经财税：新教材精讲班完整版有讲义",
-      "summary": "同学们!一定要帮我点个三连呀!需要课程配套的讲义、同款的课程PPT、以及题库app等资\n\n料的可以直接评论\n\n联系:408124866",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "工程人考证818",
-      "url": "http://www.bilibili.com/video/av117574327209432",
-      "time": "2026-12-10 20:01",
-      "heat": 81,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>同学们!一定要帮我点个三连呀!需要课程配套的讲义、同款的课程PPT、以及题库app等资\n\n料的可以直接评论\n\n联系:408124866</p>"
-    },
-    {
       "id": "d717b6faf310",
       "title": "这套全网最全零基础税务实操保姆级教程来救命了！一口气讲透增值税、企业所得税、个人所得税、印花税、附加税及残保金6大核心税种计算与申报全流程！手把手模拟真实企业报",
       "summary": "这套全网最全零基础税务实操保姆级教程来救命了！一口气讲透增值税、企业所得税、个人所得税、印花税、附加税及残保金6大核心税种计算与申报全流程！手把手模拟真实企业报",
@@ -424,8 +619,8 @@
       "platform_class": "platform-bilibili",
       "author": "财务番茄酱小姐",
       "url": "http://www.bilibili.com/video/av117742686438855",
-      "time": "2026-12-10 20:01",
-      "heat": 80,
+      "time": "2026-12-11 11:01",
+      "heat": 87,
       "discussions": "0",
       "tags": [
         "增值税",
@@ -436,6 +631,21 @@
       "detail": "<p>这套全网最全零基础税务实操保姆级教程来救命了！一口气讲透增值税、企业所得税、个人所得税、印花税、附加税及残保金6大核心税种计算与申报全流程！手把手模拟真实企业报</p>"
     },
     {
+      "id": "20f1501219b9",
+      "title": "2027高级经济师高经财税：新教材精讲班完整版有讲义",
+      "summary": "同学们!一定要帮我点个三连呀!需要课程配套的讲义、同款的课程PPT、以及题库app等资\n\n料的可以直接评论\n\n联系:408124866",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "工程人考证818",
+      "url": "http://www.bilibili.com/video/av117574327209432",
+      "time": "2026-12-11 11:01",
+      "heat": 83,
+      "discussions": "0",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>同学们!一定要帮我点个三连呀!需要课程配套的讲义、同款的课程PPT、以及题库app等资\n\n料的可以直接评论\n\n联系:408124866</p>"
+    },
+    {
       "id": "29e1eb2dd910",
       "title": "税局通知平台收入和申报收入不一致更正",
       "summary": "税局通知平台收入和申报收入不一致更正",
@@ -443,47 +653,12 @@
       "platform_class": "platform-bilibili",
       "author": "晗妈会计",
       "url": "http://www.bilibili.com/video/av117731529593239",
-      "time": "2026-12-10 20:01",
-      "heat": 70,
+      "time": "2026-12-11 11:01",
+      "heat": 71,
       "discussions": "0",
       "tags": [],
       "isHot": false,
       "detail": "<p>税局通知平台收入和申报收入不一致更正</p>"
-    },
-    {
-      "id": "e277d15a696b",
-      "title": "邓伦消失4年、薇娅退居幕后、范冰冰海外发展、袁冰妍账号解封、吴亦凡入狱：同样栽在税务风波里，五个人的结局为何天差地别？",
-      "summary": "邓伦消失4年、薇娅退居幕后、范冰冰海外发展、袁冰妍账号解封、吴亦凡入狱：同样栽在税务风波里，五个人的结局为何天差地别？",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "探索进行时5187",
-      "url": "http://www.bilibili.com/video/av117756930296621",
-      "time": "2026-12-10 20:01",
-      "heat": 70,
-      "discussions": "0",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>邓伦消失4年、薇娅退居幕后、范冰冰海外发展、袁冰妍账号解封、吴亦凡入狱：同样栽在税务风波里，五个人的结局为何天差地别？</p>"
-    },
-    {
-      "id": "5682aad9bc32",
-      "title": "让财务硬刚税务，后果有多惨？",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "念阳阳是个税务师",
-      "url": "http://www.bilibili.com/video/av117754413778258",
-      "time": "2026-12-10 20:01",
-      "heat": 60,
-      "discussions": "1",
-      "tags": [
-        "税务",
-        "财务"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
     },
     {
       "id": "94c061e4c586",
@@ -493,12 +668,29 @@
       "platform_class": "platform-bilibili",
       "author": "天蓝湖水",
       "url": "http://www.bilibili.com/video/av117736160101934",
-      "time": "2026-12-10 20:01",
-      "heat": 52,
+      "time": "2026-12-11 11:01",
+      "heat": 53,
       "discussions": "2",
       "tags": [
         "个税",
         "专项附加扣除"
+      ],
+      "isHot": false,
+      "detail": "<p>-</p>"
+    },
+    {
+      "id": "1def1db2ab39",
+      "title": "27年税务结构化小组面试基础课【公考李靠谱】",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "公考李靠谱",
+      "url": "http://www.bilibili.com/video/av117755168693106",
+      "time": "2026-12-11 11:01",
+      "heat": 52,
+      "discussions": "1",
+      "tags": [
+        "税务"
       ],
       "isHot": false,
       "detail": "<p>-</p>"
@@ -511,8 +703,8 @@
       "platform_class": "platform-bilibili",
       "author": "羿文小柳老师",
       "url": "http://www.bilibili.com/video/av117720205040257",
-      "time": "2026-12-10 20:01",
-      "heat": 35,
+      "time": "2026-12-11 11:01",
+      "heat": 36,
       "discussions": "1",
       "tags": [
         "税收",
@@ -522,72 +714,22 @@
       "detail": "<p>👍🏻+⭐+获取完整视频讲义和做题软件，电子和纸质教材 习题 真题 笔记等资料\n戳https://b23.tv/faLXIBn</p>"
     },
     {
-      "id": "289146b78c74",
-      "title": "27税务结构化小组面试基础理论课",
-      "summary": "27税务结构化小组面试基础理论课",
+      "id": "1be1e76f6fd6",
+      "title": "无票收入的监管时代来了！27年正式启动新版增值税申报表，解读一下对电商企业的影响！",
+      "summary": "无票收入的监管时代来了！27年正式启动新版增值税申报表，解读一下对电商企业的影响！",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "公考李靠谱",
-      "url": "http://www.bilibili.com/video/av117755168693106",
-      "time": "2026-12-10 20:01",
-      "heat": 34,
-      "discussions": "0",
+      "author": "金百道",
+      "url": "http://www.bilibili.com/video/av117749984598566",
+      "time": "2026-12-11 11:01",
+      "heat": 33,
+      "discussions": "3",
       "tags": [
-        "税务"
+        "增值税",
+        "报表"
       ],
       "isHot": false,
-      "detail": "<p>27税务结构化小组面试基础理论课</p>"
-    },
-    {
-      "id": "267f146bdfb0",
-      "title": "盘点率土增加税收的内政（固定值篇）",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "率土-天明",
-      "url": "http://www.bilibili.com/video/av117756879967565",
-      "time": "2026-12-10 20:01",
-      "heat": 14,
-      "discussions": "0",
-      "tags": [
-        "税收"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
-    },
-    {
-      "id": "93c59e86858c",
-      "title": "EP01_税收管辖权 · 国际双重征税-国际税收英语词汇学习卡片税",
-      "summary": "【国际税收英语】EP01 税收管辖权 · 国际双重征税 · 39 词美式发音跟读（含音标+释义+例句）\n简介首行：本系列共 16 期 · 约1000个国际税收英语词条 | 本期第 1 期 EP01 |",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "于萍律师观中东",
-      "url": "http://www.bilibili.com/video/av117451501077467",
-      "time": "2026-12-10 20:01",
-      "heat": 14,
-      "discussions": "0",
-      "tags": [
-        "税收"
-      ],
-      "isHot": false,
-      "detail": "<p>【国际税收英语】EP01 税收管辖权 · 国际双重征税 · 39 词美式发音跟读（含音标+释义+例句）\n简介首行：本系列共 16 期 · 约1000个国际税收英语词条 | 本期第 1 期 EP01 |</p>"
-    },
-    {
-      "id": "35aef69a5da7",
-      "title": "如何增加税收",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "率土宵瑶",
-      "url": "http://www.bilibili.com/video/av117686247885641",
-      "time": "2026-12-10 20:01",
-      "heat": 13,
-      "discussions": "0",
-      "tags": [
-        "税收"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
+      "detail": "<p>无票收入的监管时代来了！27年正式启动新版增值税申报表，解读一下对电商企业的影响！</p>"
     },
     {
       "id": "118303b1c837",
@@ -595,10 +737,10 @@
       "summary": "中级经济师财政税收｜增值税、企业所得税计算题难点，一次性理清",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "阿贤贰佰块",
+      "author": "羿过教育阿贤",
       "url": "http://www.bilibili.com/video/av117755923666321",
-      "time": "2026-12-10 20:01",
-      "heat": 13,
+      "time": "2026-12-11 11:01",
+      "heat": 14,
       "discussions": "0",
       "tags": [
         "增值税",
@@ -609,6 +751,41 @@
       "detail": "<p>中级经济师财政税收｜增值税、企业所得税计算题难点，一次性理清</p>"
     },
     {
+      "id": "93c59e86858c",
+      "title": "EP01_税收管辖权 · 国际双重征税-国际税收英语词汇学习卡片税",
+      "summary": "【国际税收英语】EP01 税收管辖权 · 国际双重征税 · 39 词美式发音跟读（含音标+释义+例句）\n简介首行：本系列共 16 期 · 约1000个国际税收英语词条 | 本期第 1 期 EP01 |",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "于萍律师观中东",
+      "url": "http://www.bilibili.com/video/av117451501077467",
+      "time": "2026-12-11 11:01",
+      "heat": 14,
+      "discussions": "0",
+      "tags": [
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>【国际税收英语】EP01 税收管辖权 · 国际双重征税 · 39 词美式发音跟读（含音标+释义+例句）\n简介首行：本系列共 16 期 · 约1000个国际税收英语词条 | 本期第 1 期 EP01 |</p>"
+    },
+    {
+      "id": "1b81f8989df9",
+      "title": "【直播回放】刘平 | 企业股权融资实务与税务要点",
+      "summary": "欢迎收看企业法律顾问云课堂~ \n本期主要内容：股权融资暗藏很多容易被忽略的条款陷阱与税务要点，很多风险不会当场爆发，常在两三年后集中显现。本次课程结合实务案例，用大白话拆解增资、老股转让、对赌、股权激励、资本公积等场景涉税要点，帮企业家提前识别隐性税负，避开融资踩坑。\n每周五14:00-15:30，盈科精英教育B站直播间，与您不见不散！",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "盈科精英教育",
+      "url": "http://www.bilibili.com/video/av117760872942152",
+      "time": "2026-12-11 11:01",
+      "heat": 13,
+      "discussions": "0",
+      "tags": [
+        "税务",
+        "税负"
+      ],
+      "isHot": false,
+      "detail": "<p>欢迎收看企业法律顾问云课堂~ \n本期主要内容：股权融资暗藏很多容易被忽略的条款陷阱与税务要点，很多风险不会当场爆发，常在两三年后集中显现。本次课程结合实务案例，用大白话拆解增资、老股转让、对赌、股权激励、资本公积等场景涉税要点，帮企业家提前识别隐性税负，避开融资踩坑。\n每周五14:00-15:30，盈科精英教育B站直播间，与您不见不散！</p>"
+    },
+    {
       "id": "f815592b1275",
       "title": "增值税的新规，老板必看#增值税#增值税新规#财税咨询",
       "summary": "-",
@@ -616,93 +793,11 @@
       "platform_class": "platform-bilibili",
       "author": "江姐电商财税合规",
       "url": "http://www.bilibili.com/video/av117756896740856",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 12,
       "discussions": "0",
       "tags": [
         "增值税"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
-    },
-    {
-      "id": "84190e63f01d",
-      "title": "财税合规势在必行了",
-      "summary": "财税合规势在必行了",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "卫老师聊财税",
-      "url": "http://www.bilibili.com/video/av117744062241139",
-      "time": "2026-12-10 20:01",
-      "heat": 12,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>财税合规势在必行了</p>"
-    },
-    {
-      "id": "5a4a84aa2dcb",
-      "title": "这个选错了要多花30万#分红#工资#价款#财税合规",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "道之然苏州注册公司",
-      "url": "http://www.bilibili.com/video/av117755504367373",
-      "time": "2026-12-10 20:01",
-      "heat": 11,
-      "discussions": "0",
-      "tags": [],
-      "isHot": false,
-      "detail": "<p>-</p>"
-    },
-    {
-      "id": "445e56d7c6c9",
-      "title": "【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版",
-      "summary": "【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "bili_62662085237",
-      "url": "http://www.bilibili.com/video/av117744263628117",
-      "time": "2026-12-10 20:01",
-      "heat": 10,
-      "discussions": "1",
-      "tags": [
-        "税收",
-        "财政"
-      ],
-      "isHot": false,
-      "detail": "<p>【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版</p>"
-    },
-    {
-      "id": "c5bfa993f588",
-      "title": "《税就那点事-环保税2：计税实操》",
-      "summary": "环保税是先分四类污染物，套不同公式。搞错公式或单位，税额能差十倍。\n一、大气、水污染物：污染当量数×适用税额\n核心两步：先把排放量折成“污染当量数”，再乘税额。\n污染当量数=排放量（千克）÷污染当量值\n应纳税额=污染当量数×适用税额\n常用污染当量值（千克）：二氧化硫0.95、氮氧化物0.95、烟尘/一般性粉尘4、非甲烷总烃0.95；水污染物里化学需氧量1、氨氮0.8、总磷0.25、悬浮物4、石油类",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "财税张小厨",
-      "url": "http://www.bilibili.com/video/av117752920542164",
-      "time": "2026-12-10 20:01",
-      "heat": 9,
-      "discussions": "0",
-      "tags": [
-        "纳税"
-      ],
-      "isHot": false,
-      "detail": "<p>环保税是先分四类污染物，套不同公式。搞错公式或单位，税额能差十倍。\n一、大气、水污染物：污染当量数×适用税额\n核心两步：先把排放量折成“污染当量数”，再乘税额。\n污染当量数=排放量（千克）÷污染当量值\n应纳税额=污染当量数×适用税额\n常用污染当量值（千克）：二氧化硫0.95、氮氧化物0.95、烟尘/一般性粉尘4、非甲烷总烃0.95；水污染物里化学需氧量1、氨氮0.8、总磷0.25、悬浮物4、石油类</p>"
-    },
-    {
-      "id": "0fcf71bb09a9",
-      "title": "#迟财神##财税知识##财税干货##利企财税#免租两年≠免税5种税时间点",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "迟梦笑讲财税",
-      "url": "http://www.bilibili.com/video/av117759212001647",
-      "time": "2026-12-10 20:01",
-      "heat": 9,
-      "discussions": "0",
-      "tags": [
-        "免税"
       ],
       "isHot": false,
       "detail": "<p>-</p>"
@@ -715,14 +810,32 @@
       "platform_class": "platform-bilibili",
       "author": "财务番茄酱小姐",
       "url": "http://www.bilibili.com/video/av117748407534363",
-      "time": "2026-12-10 20:01",
-      "heat": 8,
+      "time": "2026-12-11 11:01",
+      "heat": 12,
       "discussions": "0",
       "tags": [
         "税务"
       ],
       "isHot": false,
       "detail": "<p>【全新版】跨境电商财税合规新生态课！90%卖家都踩过的税务稽查雷区，零基础小白必看！手把手教你搭建阳光化财税体系，告别个人卡收款封号风险，从金税四期底层逻辑到海</p>"
+    },
+    {
+      "id": "445e56d7c6c9",
+      "title": "【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版",
+      "summary": "【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "bili_62662085237",
+      "url": "http://www.bilibili.com/video/av117744263628117",
+      "time": "2026-12-11 11:01",
+      "heat": 11,
+      "discussions": "1",
+      "tags": [
+        "税收",
+        "财政"
+      ],
+      "isHot": false,
+      "detail": "<p>【新教材视频已出】2027年高级经济师 财税 财政税收 视频 讲义 一本通完整版</p>"
     },
     {
       "id": "e22e0ebd351d",
@@ -732,7 +845,7 @@
       "platform_class": "platform-bilibili",
       "author": "凡是默",
       "url": "http://www.bilibili.com/video/av117709903829112",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 8,
       "discussions": "0",
       "tags": [],
@@ -740,37 +853,19 @@
       "detail": "<p>财税政策更新早知道</p>"
     },
     {
-      "id": "4425edbb41af",
-      "title": "2027年度个税专项附加扣除信息填报开始了， 最后申报截止时间必须在12月31日前完成。",
-      "summary": "-",
+      "id": "e0af3932ebd7",
+      "title": "财税行业正静悄悄的“清退”",
+      "summary": "真正的对手，是一码通行的企业码，是像改签名一样简单的线上变更，是自动算好收入只等点一下「确认」的申报系统。凡是能被标准化成「跑腿、递材料、填表格」的工种，终局都是免费。",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "黔贵帮老板企业管理",
-      "url": "http://www.bilibili.com/video/av117755588122559",
-      "time": "2026-12-10 20:01",
-      "heat": 5,
+      "author": "星选创业",
+      "url": "http://www.bilibili.com/video/av117761527253677",
+      "time": "2026-12-11 11:01",
+      "heat": 6,
       "discussions": "0",
-      "tags": [
-        "个税",
-        "专项附加扣除"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
-    },
-    {
-      "id": "1459618771db",
-      "title": "【财税企服管家阿华】新作上线，快来看看！",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "财税企服管家阿华",
-      "url": "http://www.bilibili.com/video/av117759295887707",
-      "time": "2026-12-10 20:01",
-      "heat": 5,
-      "discussions": "1",
       "tags": [],
       "isHot": false,
-      "detail": "<p>-</p>"
+      "detail": "<p>真正的对手，是一码通行的企业码，是像改签名一样简单的线上变更，是自动算好收入只等点一下「确认」的申报系统。凡是能被标准化成「跑腿、递材料、填表格」的工种，终局都是免费。</p>"
     },
     {
       "id": "e07836f49510",
@@ -780,7 +875,7 @@
       "platform_class": "platform-bilibili",
       "author": "律政网官方号",
       "url": "http://www.bilibili.com/video/av117743021982963",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 4,
       "discussions": "0",
       "tags": [
@@ -791,112 +886,91 @@
       "detail": "<p>从12月开始，数电发票赋额动态管理规则正式升级，大数据系统自动识别6大风险指标，只要触发任意1项，企业就会被划为2类赋额，你的发票额度、调额权限都会受限。</p>"
     },
     {
-      "id": "e76e7959fe01",
-      "title": "税务稽查来了怎么应对？购进存证一键导出",
-      "summary": "税务稽查通知来了，收购证据还散在各个系统里？开灵资源回收反向开票系统的购进存证页面，每笔自然人收购一行，五流齐不齐都标出；点看星链图，单笔证据链全摊开，绿色证据齐，红色待补充；点导出购进存证，按单或批量都行，影像原件一起打包。待补的几笔平时就能先补齐。开灵科技，AI Native 财税服务商，私信约演示。",
+      "id": "7fa5aa26d3b0",
+      "title": "税务行政复议规则，逐条讲解版，19分钟PPT讲解",
+      "summary": "税务行政复议规则，逐条讲解版，19分钟PPT讲解",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "开灵税务专家",
-      "url": "http://www.bilibili.com/video/av117754279496655",
-      "time": "2026-12-10 20:01",
-      "heat": 4,
-      "discussions": "0",
-      "tags": [
-        "税务",
-        "开票"
-      ],
-      "isHot": false,
-      "detail": "<p>税务稽查通知来了，收购证据还散在各个系统里？开灵资源回收反向开票系统的购进存证页面，每笔自然人收购一行，五流齐不齐都标出；点看星链图，单笔证据链全摊开，绿色证据齐，红色待补充；点导出购进存证，按单或批量都行，影像原件一起打包。待补的几笔平时就能先补齐。开灵科技，AI Native 财税服务商，私信约演示。</p>"
-    },
-    {
-      "id": "08c460197d54",
-      "title": "注意了！资源综合利用 增值税即征即退 备案流程 来了！  #会计实操#财税干货#资源综合利用#增值税即征即退备案#税务申报#会计",
-      "summary": "-",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "种花家的财财",
-      "url": "http://www.bilibili.com/video/av117759228773736",
-      "time": "2026-12-10 20:01",
+      "author": "杨文国讲财税",
+      "url": "http://www.bilibili.com/video/av117742485117000",
+      "time": "2026-12-11 11:01",
       "heat": 3,
       "discussions": "0",
       "tags": [
-        "增值税",
-        "税务",
-        "即征即退"
-      ],
-      "isHot": false,
-      "detail": "<p>-</p>"
-    },
-    {
-      "id": "6c228017d535",
-      "title": "增值税无票收入台账新规",
-      "summary": "老板+财务+会计注意了！从2027年1月税款属期开始，无票收入监管，正式进入台账清册管理时代。",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "律政网官方号",
-      "url": "http://www.bilibili.com/video/av117750102098235",
-      "time": "2026-12-10 20:01",
-      "heat": 2,
-      "discussions": "0",
-      "tags": [
-        "增值税",
-        "财务",
-        "会计"
-      ],
-      "isHot": false,
-      "detail": "<p>老板+财务+会计注意了！从2027年1月税款属期开始，无票收入监管，正式进入台账清册管理时代。</p>"
-    },
-    {
-      "id": "eb6e6b16eec4",
-      "title": "国考税务面试：表格图标题",
-      "summary": "国考税务面试：表格图标题",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "河南考编公考侠",
-      "url": "http://www.bilibili.com/video/av117753608412157",
-      "time": "2026-12-10 20:01",
-      "heat": 0,
-      "discussions": "0",
-      "tags": [
         "税务"
       ],
       "isHot": false,
-      "detail": "<p>国考税务面试：表格图标题</p>"
+      "detail": "<p>税务行政复议规则，逐条讲解版，19分钟PPT讲解</p>"
     },
     {
-      "id": "bdede314d83a",
-      "title": "聊聊职业规划：审计、税审、内审、会计，欢迎提问~",
-      "summary": "聊聊职业规划：审计、税审、内审、会计，欢迎提问~",
+      "id": "be7f68dc5edc",
+      "title": "税收是如何运作的?🏛️ 你的税款都去了哪里?简单了解一下。",
+      "summary": "你的税款都去了哪里?简单了解一下。\n Where does your tax money go? Here&#x27;s a simple look.",
       "source": "B站",
       "platform_class": "platform-bilibili",
-      "author": "审计三三",
-      "url": "",
-      "time": "2026-12-10 20:01",
+      "author": "InformativeHub94",
+      "url": "http://www.bilibili.com/video/av117731647037125",
+      "time": "2026-12-11 11:01",
       "heat": 0,
       "discussions": "0",
       "tags": [
-        "会计",
+        "税收"
+      ],
+      "isHot": false,
+      "detail": "<p>你的税款都去了哪里?简单了解一下。\n Where does your tax money go? Here&#x27;s a simple look.</p>"
+    },
+    {
+      "id": "a1dac1342c27",
+      "title": "新成立律所财税风险更要提前防控",
+      "summary": "#律所财税 #律师事务所财税 #北京律所 #新办律所 #律所合规",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "税务管家",
+      "url": "http://www.bilibili.com/video/av117755487459187",
+      "time": "2026-12-11 11:01",
+      "heat": 0,
+      "discussions": "0",
+      "tags": [],
+      "isHot": false,
+      "detail": "<p>#律所财税 #律师事务所财税 #北京律所 #新办律所 #律所合规</p>"
+    },
+    {
+      "id": "b05917e5d896",
+      "title": "公司注销，清税证明怎么拿?向主管税务机关申请，结清应纳税款、滞纳金、罚款，缴销发票和税控设备，确认无欠税和未申报事项后，才可申请开具。",
+      "summary": "公司注销，清税证明怎么拿?向主管税务机关申请，结清应纳税款、滞纳金、罚款，缴销发票和税控设备，确认无欠税和未申报事项后，才可申请开具。",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "宜兴乐账银会计",
+      "url": "http://www.bilibili.com/video/av117755235932221",
+      "time": "2026-12-11 11:01",
+      "heat": 0,
+      "discussions": "0",
+      "tags": [
+        "税务",
+        "纳税",
+        "发票"
+      ],
+      "isHot": false,
+      "detail": "<p>公司注销，清税证明怎么拿?向主管税务机关申请，结清应纳税款、滞纳金、罚款，缴销发票和税控设备，确认无欠税和未申报事项后，才可申请开具。</p>"
+    },
+    {
+      "id": "2a248fde4960",
+      "title": "香港公司审计找专业团队，合规做账、按时出具审计报告，规避税务风险。",
+      "summary": "-",
+      "source": "B站",
+      "platform_class": "platform-bilibili",
+      "author": "bili_74921490173",
+      "url": "http://www.bilibili.com/video/av117759715384029",
+      "time": "2026-12-11 11:01",
+      "heat": 0,
+      "discussions": "0",
+      "tags": [
+        "税务",
+        "避税",
         "审计"
       ],
       "isHot": false,
-      "detail": "<p>聊聊职业规划：审计、税审、内审、会计，欢迎提问~</p>"
-    },
-    {
-      "id": "8dad2b8a6859",
-      "title": "备案报关公证税务一站办，企业出海手续还要怎么简化？ #企业出海 #营商环境 #对外开放 #跨境服务 #韭零后财经",
-      "summary": "备案报关公证税务一站办，企业出海手续还要怎么简化？ #企业出海 #营商环境 #对外开放 #跨境服务 #韭零后财经",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "韭零后财经",
-      "url": "http://www.bilibili.com/video/av117755168692627",
-      "time": "2026-12-10 20:01",
-      "heat": 0,
-      "discussions": "0",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>备案报关公证税务一站办，企业出海手续还要怎么简化？ #企业出海 #营商环境 #对外开放 #跨境服务 #韭零后财经</p>"
+      "detail": "<p>-</p>"
     },
     {
       "id": "0eae6e42111e",
@@ -906,7 +980,7 @@
       "platform_class": "platform-bilibili",
       "author": "榮軒狐ac",
       "url": "http://www.bilibili.com/video/av117760755504609",
-      "time": "2026-12-10 20:01",
+      "time": "2026-12-11 11:01",
       "heat": 0,
       "discussions": "0",
       "tags": [
@@ -914,40 +988,6 @@
       ],
       "isHot": false,
       "detail": "<p>停云直播间税务稽查结果公布补税够买一艘新星槎</p>"
-    },
-    {
-      "id": "41333695dc85",
-      "title": "收到税务预警先别慌，关键看这一步",
-      "summary": "收到税务预警先别慌，关键看这一步",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "华税",
-      "url": "http://www.bilibili.com/video/av117759597937685",
-      "time": "2026-12-10 20:01",
-      "heat": 0,
-      "discussions": "0",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>收到税务预警先别慌，关键看这一步</p>"
-    },
-    {
-      "id": "362ef12af0eb",
-      "title": "没上外卖也补税？收款系统已报送#烟台#财税#代账#税务",
-      "summary": "没上外卖也补税？收款系统已报送#烟台#财税#代账#税务",
-      "source": "B站",
-      "platform_class": "platform-bilibili",
-      "author": "烟台财税老李",
-      "url": "http://www.bilibili.com/video/av117753792956865",
-      "time": "2026-12-10 20:01",
-      "heat": 0,
-      "discussions": "0",
-      "tags": [
-        "税务"
-      ],
-      "isHot": false,
-      "detail": "<p>没上外卖也补税？收款系统已报送#烟台#财税#代账#税务</p>"
     }
   ]
 }
